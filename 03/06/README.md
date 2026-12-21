@@ -28,3 +28,6 @@ Always prefer an integrated debugger (i.e., no name, part of e.g. VS Code).
 * Breakpoints
     * A pausing point for a debug run, in VS Code, F9 on a selected line or by clicking to the left of the line number
 
+## Set next statement
+* Used to skip to a different line, without executing what is inbetween!
+    * Right click on statement, and choose "Jump to cursor"
