@@ -28,3 +28,5 @@
 2026-12-21 11:39:31.478 DEBUG [4658236] [getUserInput@7] getUserInput() called
 2026-12-21 11:39:38.947 DEBUG [4658413] [main@19] main() called
 2026-12-21 11:39:38.947 DEBUG [4658413] [getUserInput@7] getUserInput() called
+2026-12-21 11:45:03.441 DEBUG [4665092] [main@20] main() called
+2026-12-21 11:45:03.441 DEBUG [4665092] [getUserInput@7] getUserInput() called
