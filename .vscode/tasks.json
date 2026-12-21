@@ -16,7 +16,8 @@
                 "-Wextra",
                 "-Werror",
                 "-pedantic-errors",
-                "${file}",
+                // "${file}",
+                "${fileDirname}/**.cpp",
                 "-o",
                 "${fileDirname}/${fileBasenameNoExtension}"
             ],
