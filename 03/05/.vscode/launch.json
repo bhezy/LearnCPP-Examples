@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Clang++ C++23 Debug",
+            "type": "lldb",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}",
+            "args": [],
+            "cwd": "${fileDirname}",
+            "terminal": "integrated",
+            "stopOnEntry": false,
+            "preLaunchTask": "Clang++ C++23 Build",
+            "initCommands": [
+                "settings set target.process.thread.step-avoid-regexp \"\""
+            ]
+        }
+    ]
+}
