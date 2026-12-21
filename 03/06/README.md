@@ -17,6 +17,7 @@ Always prefer an integrated debugger (i.e., no name, part of e.g. VS Code).
 * Step back
     * ... some programs have this, e.g., Visual Studio Enterprise Edition
 
+# 3.7 - Using an integrated debugger: Running and breakpoints
 ## Run to
 * Run to cursor
     * In VS Code, when already debugging, right click on a desired line and select "Run to Cursor"
