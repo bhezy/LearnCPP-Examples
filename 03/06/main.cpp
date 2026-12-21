@@ -1,13 +1,20 @@
 #include <iostream>
 
-void printValue(int value)
+void a()
 {
-    std::cout << value << '\n';
+	std::cout << "a() called\n";
+}
+
+void b()
+{
+	std::cout << "b() called\n";
+	a();
 }
 
 int main()
 {
-    printValue(5);
+	a();
+	b();
 
-    return 0;
+	return 0;
 }
