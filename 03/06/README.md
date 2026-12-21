@@ -16,3 +16,15 @@ Always prefer an integrated debugger (i.e., no name, part of e.g. VS Code).
     * VS Code: Shift+F11
 * Step back
     * ... some programs have this, e.g., Visual Studio Enterprise Edition
+
+## Run to
+* Run to cursor
+    * In VS Code, when already debugging, right click on a desired line and select "Run to Cursor"
+* Continue
+    * Continue command! F5 in VS Code
+* Start
+    * Starts from the beginning of a program, but must not already be in a debug session
+    * In VS Code, F5 (maybe without stopAtEntry: true?)
+* Breakpoints
+    * A pausing point for a debug run, in VS Code, F9 on a selected line or by clicking to the left of the line number
+
